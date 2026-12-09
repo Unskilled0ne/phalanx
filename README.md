@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`hardening-labs/phalanx`](https://github.com/Unskilled0ne/hardening-labs/tree/main/phalanx) with its full history. This repository is archived.
+
 # phalanx
 
 **Kubernetes pod-security, shifted left: policy gates that reject an insecure workload and pass a hardened one.**
